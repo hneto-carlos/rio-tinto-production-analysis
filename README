@@ -44,6 +44,56 @@ To answer a key strategic question:
 
 ---
 
+# 📊 Key Visuals
+
+## 📈 Production Trend (Pilbara)
+
+![Production Trend](images/Rio Tinto Annual Iron Ore Production (Pilbara).png)
+
+👉 Production shows steady growth with a temporary drop in 2021.
+
+---
+
+## 💰 Production vs Iron Ore Price
+
+![Production vs Price](images/Production vs Iron Ore Price.png)
+
+👉 Prices are highly volatile, while production remains stable.
+
+---
+
+## ⏳ Lag Analysis (Price Signals)
+
+![Lag Price](images/Production vs Lagged Price Signals.png)
+
+👉 Even with delayed signals, production does not react to price changes.
+
+---
+
+## 🇨🇳 Demand Analysis (PMI)
+
+![PMI Analysis](images/Production vs Lagged PMI Signals (Index = 100).png)
+
+👉 No clear relationship between China demand and production.
+
+---
+
+## 🔄 Volatility Analysis
+
+![Volatility](images/Production vs Price Volatility.png)
+
+👉 Production is not influenced by price volatility.
+
+---
+
+## 🔗 Correlation Analysis
+
+![Correlation](images/Correlation full data and COVID removed.png)
+
+👉 Weak correlation between production and both price and demand indicators.
+
+---
+
 ## 🔍 Key Findings
 
 - **Weak correlation between production and price**
