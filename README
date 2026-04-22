@@ -1,0 +1,91 @@
+# Rio Tinto Production Strategy Analysis
+
+## 📊 Project Overview
+
+This project investigates whether Rio Tinto adjusts its iron ore production in response to market signals such as price fluctuations and demand from China.
+
+The analysis focuses on Pilbara operations (Australia) and explores the relationship between production, iron ore prices, and China’s manufacturing activity.
+
+---
+
+## 🎯 Objective
+
+To answer a key strategic question:
+
+**Do large mining companies adjust production based on market conditions?**
+
+---
+
+## 📁 Data Sources
+
+- **Production Data**  
+  Rio Tinto operational reports (Pilbara)  
+  Quarterly data (2014–2025)
+
+- **Iron Ore Prices**  
+  Federal Reserve Economic Data (FRED)  
+  Series: PIORECRUSDM
+
+- **China Demand Proxy**  
+  Manufacturing PMI (NBS / CFLP)  
+  Monthly data aggregated to quarterly
+
+---
+
+## ⚙️ Methodology
+
+1. Data cleaning and alignment (quarterly level)
+2. Feature engineering:
+   - Lag variables (1Q and 2Q)
+3. Correlation analysis
+4. Regression modeling (OLS)
+5. Visualization of trends and relationships
+6. Sensitivity analysis (excluding COVID period – 2021)
+
+---
+
+## 🔍 Key Findings
+
+- **Weak correlation between production and price**
+- **No significant lagged relationship**
+- **No clear link with China PMI (demand proxy)**
+
+Production remains relatively stable despite market volatility.
+
+---
+
+## 💡 Insight
+
+Iron ore production at Rio Tinto appears to be driven by:
+
+- Operational capacity
+- Infrastructure and logistics
+- Long-term strategic planning
+
+Rather than short-term market signals.
+
+> **In mining, stability beats market timing.**
+
+---
+
+## 📈 Tools & Libraries
+
+- Python
+- Pandas
+- Seaborn / Matplotlib
+- Statsmodels
+
+---
+
+## 📌 Notes
+
+- All data was standardized to quarterly frequency
+- PMI values represent an index (not absolute demand)
+- Results remain consistent even when excluding 2021 (COVID disruption)
+
+---
+
+## 🔗 Author
+
+Carlos Hass Neto  
+[LinkedIn](https://www.linkedin.com/in/carlos-hass-880b6497/)
